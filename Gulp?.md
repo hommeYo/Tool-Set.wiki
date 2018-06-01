@@ -1,4 +1,4 @@
-## gulp plugin
+# gulp plugin
 * gulp-concat :: js 파일 병합
 * gulp-uglify :: js 파일 minify
 * gulp-minify-css :: css 파일 minify
